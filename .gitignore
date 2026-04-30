@@ -25,3 +25,16 @@ outputs/figures/*.png
 outputs/figures/*.jpg
 outputs/figures/*.jpeg
 outputs/figures/*.svg
+
+# Local temporary files
+.tmp/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
+.DS_Store
+
+# Submission/review zip files should not be committed
+*.zip
+phase*_review_files.zip
+WU_XIZHENG_POLI3148_Assignment1.zip
