@@ -1,0 +1,31 @@
+grouping_level,time_group,political_violence_event_category,event_count,group_total,event_share
+period,pre_war,Battles,285,1176,0.2423469387755102
+period,pre_war,Explosions/Remote violence,20,1176,0.017006802721088437
+period,pre_war,Other political violence event categories,13,1176,0.011054421768707483
+period,pre_war,Political violence; Demonstrations,193,1176,0.1641156462585034
+period,pre_war,Violence against civilians,665,1176,0.5654761904761905
+period,post_war,Battles,5135,12404,0.4139793614962915
+period,post_war,Explosions/Remote violence,3855,12404,0.31078684295388587
+period,post_war,Other political violence event categories,16,12404,0.0012899064817800709
+period,post_war,Political violence; Demonstrations,6,12404,0.0004837149306675266
+period,post_war,Violence against civilians,3392,12404,0.27346017413737506
+conflict_phase,pre_war_baseline,Battles,285,1176,0.2423469387755102
+conflict_phase,pre_war_baseline,Explosions/Remote violence,20,1176,0.017006802721088437
+conflict_phase,pre_war_baseline,Other political violence event categories,13,1176,0.011054421768707483
+conflict_phase,pre_war_baseline,Political violence; Demonstrations,193,1176,0.1641156462585034
+conflict_phase,pre_war_baseline,Violence against civilians,665,1176,0.5654761904761905
+conflict_phase,war_onset,Battles,801,1227,0.6528117359413202
+conflict_phase,war_onset,Explosions/Remote violence,123,1227,0.10024449877750612
+conflict_phase,war_onset,Other political violence event categories,8,1227,0.006519967400162999
+conflict_phase,war_onset,Political violence; Demonstrations,2,1227,0.0016299918500407497
+conflict_phase,war_onset,Violence against civilians,293,1227,0.23879380603096984
+conflict_phase,war_year_1,Battles,2403,5170,0.46479690522243716
+conflict_phase,war_year_1,Explosions/Remote violence,1651,5170,0.31934235976789166
+conflict_phase,war_year_1,Other political violence event categories,2,5170,0.00038684719535783365
+conflict_phase,war_year_1,Political violence; Demonstrations,2,5170,0.00038684719535783365
+conflict_phase,war_year_1,Violence against civilians,1112,5170,0.2150870406189555
+conflict_phase,war_year_2,Battles,1931,6007,0.32145829865157316
+conflict_phase,war_year_2,Explosions/Remote violence,2081,6007,0.34642916597303147
+conflict_phase,war_year_2,Other political violence event categories,6,6007,0.000998834692858332
+conflict_phase,war_year_2,Political violence; Demonstrations,2,6007,0.000332944897619444
+conflict_phase,war_year_2,Violence against civilians,1987,6007,0.3307807557849176

@@ -1,0 +1,27 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
+.DS_Store
+.tmp/
+
+# Python build/test artifacts
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local editor/system files
+.vscode/
+.idea/
+Thumbs.db
+
+# Generated figure exports
+outputs/figures/*.png
+outputs/figures/*.jpg
+outputs/figures/*.jpeg
+outputs/figures/*.svg

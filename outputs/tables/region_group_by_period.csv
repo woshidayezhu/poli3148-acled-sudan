@@ -1,0 +1,11 @@
+region_group,period,event_count_all,political_violence_event_count,reported_fatalities_all,reported_fatalities_political_violence,civilian_targeted_event_count
+Khartoum,post_war,6855,6050,11217,11217,1344
+Khartoum,pre_war,880,199,89,85,191
+Darfur,post_war,3541,2670,19802,19801,1224
+Darfur,pre_war,993,578,1136,1135,434
+Kordofan,post_war,1495,1114,4702,4700,402
+Kordofan,pre_war,347,147,354,354,97
+Central Nile Corridor,post_war,3103,2137,6887,6878,1343
+Central Nile Corridor,pre_war,473,24,16,16,21
+Other Sudan,post_war,1103,433,1052,1052,181
+Other Sudan,pre_war,858,228,885,880,132

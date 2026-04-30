@@ -1,0 +1,19 @@
+Report Generation Diagnostics
+=============================
+
+Output path: docs/index.html
+docs/index.html exists: True
+File size: 4,652,132 bytes
+Approximate analytical word count: 1419
+Figures embedded: 6
+cdn.plot.ly appears: False
+External Plotly CDN script dependency: False
+Absolute local Windows paths appear: False
+Q&A defense appears: False
+confirmed deaths appears: False
+
+References included:
+- ACLED. ACLED Codebook.
+- ACLED. Fatalities Methodology.
+- ACLED. Regional Overview: Africa | April 2023.
+- ACLED. About the Conflict Index.

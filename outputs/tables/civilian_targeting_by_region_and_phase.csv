@@ -1,0 +1,21 @@
+region_group,conflict_phase,political_violence_event_count,civilian_targeted_event_count,civilian_targeted_share
+Khartoum,pre_war_baseline,199,191,0.9597989949748744
+Khartoum,war_onset,777,199,0.25611325611325614
+Khartoum,war_year_1,3265,593,0.18162327718223584
+Khartoum,war_year_2,2008,552,0.2749003984063745
+Darfur,pre_war_baseline,578,434,0.7508650519031141
+Darfur,war_onset,309,138,0.44660194174757284
+Darfur,war_year_1,654,267,0.40825688073394495
+Darfur,war_year_2,1707,819,0.4797891036906854
+Kordofan,pre_war_baseline,147,97,0.6598639455782312
+Kordofan,war_onset,73,13,0.1780821917808219
+Kordofan,war_year_1,501,173,0.34530938123752497
+Kordofan,war_year_2,540,216,0.4
+Central Nile Corridor,pre_war_baseline,24,21,0.875
+Central Nile Corridor,war_onset,22,7,0.3181818181818182
+Central Nile Corridor,war_year_1,598,380,0.6354515050167224
+Central Nile Corridor,war_year_2,1517,956,0.6301911667765326
+Other Sudan,pre_war_baseline,228,132,0.5789473684210527
+Other Sudan,war_onset,46,11,0.2391304347826087
+Other Sudan,war_year_1,152,76,0.5
+Other Sudan,war_year_2,235,94,0.4

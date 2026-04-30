@@ -1,0 +1,140 @@
+Raw ACLED Sudan Data Audit
+===========================
+
+Raw file: C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\data\raw\acled_sudan_2022_2025.csv
+Shape: 19,648 rows x 31 columns
+
+Columns:
+- event_id_cnty
+- event_date
+- year
+- time_precision
+- disorder_type
+- event_type
+- sub_event_type
+- actor1
+- assoc_actor_1
+- inter1
+- actor2
+- assoc_actor_2
+- inter2
+- interaction
+- civilian_targeting
+- iso
+- region
+- country
+- admin1
+- admin2
+- admin3
+- location
+- latitude
+- longitude
+- geo_precision
+- source
+- source_scale
+- notes
+- fatalities
+- tags
+- timestamp
+
+Expected column validation:
+All expected columns are present.
+Extra columns in raw export: time_precision
+
+Date range based on event_date: 2022-01-02 to 2025-04-30 (19648 parseable values)
+
+Country values and counts:
+country  count
+  Sudan  19648
+
+Event type counts:
+                event_type  count
+                   Battles   5420
+Violence against civilians   4057
+Explosions/Remote violence   3875
+    Strategic developments   3725
+                  Protests   2458
+                     Riots    113
+
+Disorder type counts:
+                     disorder_type  count
+                Political violence  13381
+            Strategic developments   3725
+                    Demonstrations   2343
+Political violence; Demonstrations    199
+
+Admin1 counts:
+        admin1  count
+      Khartoum   7735
+    Al Jazirah   2462
+  North Darfur   2263
+  South Darfur    976
+North Kordofan    766
+   West Darfur    606
+South Kordofan    581
+        Sennar    581
+    White Nile    533
+ West Kordofan    495
+Central Darfur    460
+    River Nile    327
+         Abyei    318
+       Gedaref    312
+       Red Sea    300
+      Northern    252
+     Blue Nile    243
+   East Darfur    229
+       Kassala    209
+
+Reported fatalities summary:
+count    19648.000000
+mean         2.348331
+std         13.169118
+min          0.000000
+25%          0.000000
+50%          0.000000
+75%          1.000000
+max       1000.000000
+Total reported fatalities: 46,140
+
+Missing value counts:
+            column  missing_count  missing_percent   dtype
+     event_id_cnty              0         0.000000  object
+        event_date              0         0.000000  object
+              year              0         0.000000   int64
+    time_precision              0         0.000000   int64
+     disorder_type              0         0.000000  object
+        event_type              0         0.000000  object
+    sub_event_type              0         0.000000  object
+            actor1              0         0.000000  object
+     assoc_actor_1          15448        78.623779  object
+            inter1              0         0.000000  object
+            actor2           3989        20.302321  object
+     assoc_actor_2          15393        78.343852  object
+            inter2           3989        20.302321  object
+       interaction              0         0.000000  object
+civilian_targeting          14279        72.674064  object
+               iso              0         0.000000   int64
+            region              0         0.000000  object
+           country              0         0.000000  object
+            admin1              0         0.000000  object
+            admin2              0         0.000000  object
+            admin3          19648       100.000000 float64
+          location              0         0.000000  object
+          latitude              0         0.000000 float64
+         longitude              0         0.000000 float64
+     geo_precision              0         0.000000   int64
+            source              0         0.000000  object
+      source_scale              0         0.000000  object
+             notes              0         0.000000  object
+        fatalities              0         0.000000   int64
+              tags          16837        85.693200  object
+         timestamp              0         0.000000   int64
+
+
+First 5 rows:
+event_id_cnty event_date  year  time_precision      disorder_type                 event_type   sub_event_type                           actor1   assoc_actor_1            inter1            actor2                                       assoc_actor_2    inter2                 interaction civilian_targeting  iso          region country         admin1       admin2  admin3    location  latitude  longitude  geo_precision                  source  source_scale                                                                                                                                                                                                                                                                 notes  fatalities                 tags  timestamp
+     SUD16224 2022-01-03  2022               2 Political violence Violence against civilians           Attack Misseriya Ethnic Militia (Sudan)             NaN  Identity militia Civilians (Sudan) Ngok Clan Group (Sudan); Dinka Ethnic Group (Sudan) Civilians  Identity militia-Civilians Civilian targeting  729 Northern Africa   Sudan          Abyei        Abyei     NaN       Abyei    9.5899    28.4486              2 Eye Radio (South Sudan) International Around 3 January 2022 (as reported), Misseriya militia attacked an unspecified village in the disputed Abyei area [coded to Abyei town], killing one person (implied to be Ngok Dinka, and coded as such). UNISFA peacekeepers detained at least 11 of the attackers.           1                  NaN 1641863886
+     SUD16226 2022-01-03  2022               1 Political violence Violence against civilians           Attack  Darfur Communal Militia (Sudan)             NaN  Identity militia Civilians (Sudan)                                 Labor Group (Sudan) Civilians  Identity militia-Civilians Civilian targeting  729 Northern Africa   Sudan    West Darfur     Kereneik     NaN      Mazrub   13.5359    22.8856              2           Radio Dabanga      National         On 3 January 2022, armed men (assumed Darfur communal militia) attacked and looted a commercial vehicle traveling between Saraf Omra and El Geneina [coded to Mazrub, Kereneik locality, West Darfur state]. One person was killed and one other was injured.           1                  NaN 1754411230
+     SUD16222 2022-01-03  2022               1 Political violence Explosions/Remote violence          Grenade Unidentified Armed Group (Sudan)             NaN Political militia Civilians (Sudan)                                                 NaN Civilians Political militia-Civilians Civilian targeting  729 Northern Africa   Sudan South Kordofan Abu Jubayhah     NaN Abu Jubaiha   11.4544    31.2360              1           Radio Dabanga      National                  On 3 January 2022, unidentified gunmen suspected to be from the Rahmaniya area fired Rocket Propelled Grenade (RPG) at Umm Kadada neighborhood in Abu Jubaiha (Abu Jubayhah locality, South Kordofan state). No further details. Casualties unknown.           0                  NaN 1754411230
+     SUD16273 2022-01-05  2022               1 Political violence Violence against civilians           Attack  Darfur Communal Militia (Sudan)             NaN  Identity militia Civilians (Sudan)                Refugees/IDPs (Sudan); Women (Sudan) Civilians  Identity militia-Civilians Civilian targeting  729 Northern Africa   Sudan   North Darfur       Tawila     NaN Amara Jadid   13.3338    24.8973              1               Al Rakoba      National                                        On 5 January 2022, three armed men (assumed Darfur communal militia), riding on camels, shot and injured a displaced woman in Amara Jadid (Tawila locality, North Darfur state). This is after they wanted to loot her donkey.           0                  NaN 1754411230
+     SUD16277 2022-01-09  2022               1     Demonstrations                   Protests Peaceful protest               Protesters (Sudan) Farmers (Sudan)        Protesters               NaN                                                 NaN       NaN             Protesters only                NaN  729 Northern Africa   Sudan       Northern    Ad Dabbah     NaN    Ed Debba   18.0500    30.9500              1           Radio Dabanga      National                On 9 January 2022, activists and farmers started a sit-in protest and closed [through unspecific means] the Sheryan El Shimal highway that leads to Egypt in Ed Debba (Ad Dabbah locality, Northern state) against increased electricity bill tariffs.           0 crowd size=no report 1642443562

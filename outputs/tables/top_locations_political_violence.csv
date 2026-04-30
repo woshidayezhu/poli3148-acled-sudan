@@ -1,0 +1,26 @@
+region_group,admin1,admin2,location,latitude,longitude,political_violence_event_count,reported_fatalities,civilian_targeted_event_count
+Darfur,North Darfur,Al Fasher,El Fasher,13.6264,25.3559,617,6403,117
+Darfur,South Darfur,Nyala Janoub,Nyala,12.0556,24.8906,345,1361,167
+Khartoum,Khartoum,Khartoum,Khartoum,15.5699,32.5532,312,236,151
+Khartoum,Khartoum,Um Bada,Ombada,15.6477,32.3873,296,749,85
+Khartoum,Khartoum,Bahri,Khartoum North,15.6248,32.5306,226,194,54
+Khartoum,Khartoum,Omdurman,Omdurman,15.6346,32.4645,221,241,93
+Khartoum,Khartoum,Khartoum,Khartoum - Downtown,15.6026,32.5262,197,372,2
+Kordofan,North Kordofan,Sheikan,El Obeid,13.1842,30.2167,193,876,60
+Khartoum,Khartoum,Omdurman,Omdurman - Al Fitahab,15.598,32.4613,190,461,36
+Khartoum,Khartoum,Karrari,Karari,15.7923,32.5311,186,534,73
+Khartoum,Khartoum,Karrari,Omdurman - Al Thawra,15.6921,32.4854,166,453,85
+Khartoum,Khartoum,Jebel Awlia,Khartoum - Al Azhari,15.5035,32.5632,165,273,41
+Khartoum,Khartoum,Bahri,Khartoum North - Shambat,15.6594,32.53,161,210,49
+Khartoum,Khartoum,Khartoum,Khartoum - Burri,15.6046,32.5781,159,79,38
+Darfur,West Darfur,El Geneina,El Geneina,13.4413,22.4454,158,2728,109
+Khartoum,Khartoum,Bahri,Halfayat Al Muluk,15.7014,32.5508,158,238,29
+Khartoum,Khartoum,Khartoum,Khartoum - Al Mujahdeen,15.5287,32.5806,153,48,2
+Central Nile Corridor,Al Jazirah,Medani Al Kubra,Wad Medani,14.3983,33.5477,146,368,91
+Khartoum,Khartoum,Khartoum,Khartoum - Jabra,15.5253,32.5165,146,150,16
+Darfur,North Darfur,Al Fasher,Abu Shouk IDP Camp,13.674,25.3685,144,716,97
+Khartoum,Khartoum,Sharg An Neel,Al Jarif East,15.5824,32.6039,143,213,25
+Darfur,Central Darfur,Zalingi,Zalingei,12.9075,23.4706,142,403,74
+Khartoum,Khartoum,Khartoum,Khartoum - Military Armory Complex,15.5443,32.5069,133,142,0
+Khartoum,Khartoum,Jebel Awlia,Jabal Aulia,15.251,32.5214,119,280,27
+Khartoum,Khartoum,Bahri,Khartoum North - Kobar,15.6244,32.5514,115,165,3

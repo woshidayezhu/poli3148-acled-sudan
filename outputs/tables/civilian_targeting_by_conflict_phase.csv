@@ -1,0 +1,5 @@
+conflict_phase,political_violence_event_count,civilian_targeted_event_count,civilian_targeted_share
+pre_war_baseline,1176,875,0.7440476190476191
+war_onset,1227,368,0.29991850040749796
+war_year_1,5170,1489,0.28800773694390713
+war_year_2,6007,2637,0.4389878475112369

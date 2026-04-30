@@ -1,0 +1,19 @@
+finding_key,finding_value,denominator_or_context,source_table,interpretation_note
+pre_war_events_per_day,2.5128205128205128,"Political violence events per day, 2022-01-02 to 2023-04-14",main_pre_post_rate_comparison.csv,Descriptive pre-breakpoint rate.
+post_war_events_per_day,16.60508701472557,"Political violence events per day, 2023-04-15 to 2025-04-30",main_pre_post_rate_comparison.csv,Descriptive post-breakpoint rate.
+pre_war_reported_fatalities_per_day,5.277777777777778,Reported fatalities per day in political violence events,main_pre_post_rate_comparison.csv,Uses ACLED reported fatality estimates.
+post_war_reported_fatalities_per_day,58.431057563587686,Reported fatalities per day in political violence events,main_pre_post_rate_comparison.csv,Uses ACLED reported fatality estimates.
+war_onset_khartoum_event_share,0.6332518337408313,Share of war_onset political violence events,main_region_phase_burden.csv,Regional share within phase.
+war_year_2_khartoum_event_share,0.33427667720992177,Share of war_year_2 political violence events,main_region_phase_burden.csv,Regional share within phase.
+war_year_2_darfur_event_share,0.28416847011819546,Share of war_year_2 political violence events,main_region_phase_burden.csv,Regional share within phase.
+war_year_2_central_nile_corridor_event_share,0.25253870484434826,Share of war_year_2 political violence events,main_region_phase_burden.csv,Regional share within phase.
+war_onset_active_admin1_mean,12.0,Mean monthly active admin1 count during war_onset,main_spatial_diffusion_by_phase.csv,Project-created monthly spatial indicator.
+war_year_2_active_admin1_mean,16.916666666666668,Mean monthly active admin1 count during war_year_2,main_spatial_diffusion_by_phase.csv,Project-created monthly spatial indicator.
+war_onset_admin1_diffusion_score_mean,0.5512051804987923,Mean monthly 1-HHI across admin1 units during war_onset,main_spatial_diffusion_by_phase.csv,Higher score means less concentration.
+war_year_2_admin1_diffusion_score_mean,0.7880599975296881,Mean monthly 1-HHI across admin1 units during war_year_2,main_spatial_diffusion_by_phase.csv,Higher score means less concentration.
+war_year_2_darfur_reported_fatalities,11573,Reported fatalities in Darfur political violence events during war_year_2,main_region_phase_burden.csv,"Reported fatality burden, not event count."
+war_year_2_central_nile_reported_fatalities,5771,Reported fatalities in Central Nile Corridor political violence events during war_year_2,main_region_phase_burden.csv,"Reported fatality burden, not event count."
+war_year_2_civilian_targeted_event_count,2637,Civilian-targeted political violence events during war_year_2,main_conflict_phase_rate_summary.csv,Count and share should be read together.
+war_year_2_civilian_targeted_share,0.4389878475112369,Share of war_year_2 political violence events with civilian targeting,main_conflict_phase_rate_summary.csv,Share of political violence events.
+top_postwar_actor_pair,Military Forces of Sudan (2019-) | Rapid Support Forces,Most frequent actor_pair in post-war political violence events,main_top_actor_pairs_postwar.csv,Descriptive frequency only.
+top_postwar_actor_pair_event_count,5498,Event count for top post-war actor_pair,main_top_actor_pairs_postwar.csv,Descriptive frequency only.

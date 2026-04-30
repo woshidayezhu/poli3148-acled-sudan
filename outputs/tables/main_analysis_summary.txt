@@ -1,0 +1,54 @@
+Main Analysis Summary
+=====================
+
+Saved tables:
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_pre_post_rate_comparison.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_conflict_phase_rate_summary.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_monthly_political_violence_trends.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_monthly_region_group_shares.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_spatial_diffusion_by_month.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_spatial_diffusion_by_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_region_phase_burden.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_civilian_targeting_analysis.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_event_type_shift_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_top_actor_pairs_by_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_top_actor_pairs_postwar.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\main_findings_for_report.csv
+
+Saved figures:
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_01_monthly_intensity_and_reported_fatalities.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_02_region_share_over_time.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_03_spatial_diffusion_indicators.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_04_region_phase_burden.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_05_civilian_targeting_by_region_and_phase.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\main_fig_06_event_type_shift.html
+
+Key computed results from main_findings_for_report.csv:
+- pre_war_events_per_day: 2.5128205128205128 (Political violence events per day, 2022-01-02 to 2023-04-14; source: main_pre_post_rate_comparison.csv)
+- post_war_events_per_day: 16.60508701472557 (Political violence events per day, 2023-04-15 to 2025-04-30; source: main_pre_post_rate_comparison.csv)
+- pre_war_reported_fatalities_per_day: 5.277777777777778 (Reported fatalities per day in political violence events; source: main_pre_post_rate_comparison.csv)
+- post_war_reported_fatalities_per_day: 58.431057563587686 (Reported fatalities per day in political violence events; source: main_pre_post_rate_comparison.csv)
+- war_onset_khartoum_event_share: 0.6332518337408313 (Share of war_onset political violence events; source: main_region_phase_burden.csv)
+- war_year_2_khartoum_event_share: 0.33427667720992177 (Share of war_year_2 political violence events; source: main_region_phase_burden.csv)
+- war_year_2_darfur_event_share: 0.28416847011819546 (Share of war_year_2 political violence events; source: main_region_phase_burden.csv)
+- war_year_2_central_nile_corridor_event_share: 0.25253870484434826 (Share of war_year_2 political violence events; source: main_region_phase_burden.csv)
+- war_onset_active_admin1_mean: 12.0 (Mean monthly active admin1 count during war_onset; source: main_spatial_diffusion_by_phase.csv)
+- war_year_2_active_admin1_mean: 16.916666666666668 (Mean monthly active admin1 count during war_year_2; source: main_spatial_diffusion_by_phase.csv)
+- war_onset_admin1_diffusion_score_mean: 0.5512051804987923 (Mean monthly 1-HHI across admin1 units during war_onset; source: main_spatial_diffusion_by_phase.csv)
+- war_year_2_admin1_diffusion_score_mean: 0.7880599975296881 (Mean monthly 1-HHI across admin1 units during war_year_2; source: main_spatial_diffusion_by_phase.csv)
+- war_year_2_darfur_reported_fatalities: 11573 (Reported fatalities in Darfur political violence events during war_year_2; source: main_region_phase_burden.csv)
+- war_year_2_central_nile_reported_fatalities: 5771 (Reported fatalities in Central Nile Corridor political violence events during war_year_2; source: main_region_phase_burden.csv)
+- war_year_2_civilian_targeted_event_count: 2637 (Civilian-targeted political violence events during war_year_2; source: main_conflict_phase_rate_summary.csv)
+- war_year_2_civilian_targeted_share: 0.4389878475112369 (Share of war_year_2 political violence events with civilian targeting; source: main_conflict_phase_rate_summary.csv)
+- top_postwar_actor_pair: Military Forces of Sudan (2019-) | Rapid Support Forces (Most frequent actor_pair in post-war political violence events; source: main_top_actor_pairs_postwar.csv)
+- top_postwar_actor_pair_event_count: 5498 (Event count for top post-war actor_pair; source: main_top_actor_pairs_postwar.csv)
+
+Caveats:
+- Descriptive analysis only.
+- Reported fatalities are ACLED reported fatality estimates.
+- ACLED reported events are not all events that occurred.
+- Pre/post comparison does not establish causality.
+- region_group and diffusion_score are project-created analytical constructs.
+
+Additional notes:
+- Optional top actor-pair figure was skipped because actor-pair labels are long; tables preserve the descriptive evidence more readably.

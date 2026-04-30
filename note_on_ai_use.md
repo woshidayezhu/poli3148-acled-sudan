@@ -1,0 +1,15 @@
+# Note on AI Use
+
+In this project, I used AI tools throughout the workflow.
+
+I used ChatGPT mainly for planning, research design, prompt writing, and review. At the beginning, I asked ChatGPT to help me understand the assignment requirements and design a feasible project using ACLED data. After discussion, I decided to study Sudan from 2022 to 2025, focusing on how the April 2023 outbreak of war changed the geography and civilian impact of political violence. ChatGPT helped me refine the research question, the regional grouping, the conflict phases, and the main analytical logic. It also helped me think about the difference between all ACLED events and political violence events, and reminded me not to treat reported fatalities as confirmed deaths.
+
+I used Codex mainly for coding and project implementation. I gave Codex step-by-step prompts to create the project folder, copy and audit the raw ACLED file, build the data cleaning notebook, create exploratory analysis, run the main analysis, and generate the final HTML report. Codex helped write Python code, create Jupyter notebooks, generate Plotly figures, save tables, and build scripts such as `Z_generate_report.py` and `Z_final_submission_audit.py`.
+
+My workflow was not to ask AI for a final answer all at once. Instead, I divided the project into phases: raw data audit, data cleaning, exploratory analysis, main analysis, report generation, report polishing, README, and final audit. After each phase, I reviewed the agent’s output and checked whether the results made sense. When there were possible issues, such as unclear wording in the HTML report, possible overclaiming, or environment problems with Plotly, I asked for revisions or further checks.
+
+I personally downloaded the ACLED data from the ACLED export tool and placed it in the project folder. I also reviewed the major outputs, including the cleaned data summary, event counts, region-group tables, main findings table, and final HTML diagnostics. I checked whether the report used careful language, especially for “reported fatalities,” and whether it avoided unsupported causal claims. I also checked that the final report did not contain local file paths, external Plotly CDN dependency, or process notes that should not appear in a formal report.
+
+AI also helped with writing and editing the final report text, but the numerical claims in the report came from the generated tables and scripts. I did not ask AI to invent data, citations, or findings. When sources were needed, I used official ACLED sources such as the ACLED Codebook, ACLED Fatalities Methodology, and ACLED’s April 2023 regional overview.
+
+Overall, AI was useful for organizing the work, writing code, debugging, producing visualizations, and improving the clarity of the report. However, I understand that I am responsible for the final project. I reviewed the outputs, made the key research decisions, and take responsibility for the accuracy and integrity of the submitted work.

@@ -1,0 +1,21 @@
+rank,actor_pair,political_violence_event_count,reported_fatalities,civilian_targeted_event_count
+1,Military Forces of Sudan (2019-) | Rapid Support Forces,5498,14352,0
+2,Rapid Support Forces | Civilians (Sudan),3108,8205,3108
+3,Rapid Support Forces | Military Forces of Sudan (2019-),1012,10016,0
+4,Military Forces of Sudan (2019-) | Civilians (Sudan),516,3473,516
+5,Unidentified Armed Group (Sudan) | Civilians (Sudan),295,533,295
+6,Military Forces of Sudan (2019-) | No second actor recorded,238,0,0
+7,Darfur Communal Militia (Sudan) | Civilians (Sudan),229,250,229
+8,Rapid Support Forces | No second actor recorded,225,0,0
+9,Military Forces of Sudan (2019-) | SPLM-N-Abdelaziz: Sudan People's Liberation Movement (North) (Abdelaziz al-Hilu faction),63,191,0
+10,Unidentified Armed Group (Sudan) | No second actor recorded,58,0,0
+11,Rapid Support Forces | Rapid Support Forces,54,271,0
+12,Darfur Arab Militia (Sudan) | Civilians (Sudan),53,74,53
+13,SPLM-N-Abdelaziz: Sudan People's Liberation Movement (North) (Abdelaziz al-Hilu faction) | Military Forces of Sudan (2019-),46,134,0
+14,Military Forces of Sudan (2019-) Military Intelligence Service | Civilians (Sudan),35,52,35
+15,Rapid Support Forces | Darfur Joint Forces/JSAMF: Joint Force of Armed Struggle Movement,30,638,0
+16,Twic Clan Militia (South Sudan) | Civilians (Sudan),25,111,25
+17,Military Forces of Sudan (2019-2023) Rapid Support Forces | Military Forces of Sudan (2019-),24,89,0
+18,Darfur Joint Forces/JSAMF: Joint Force of Armed Struggle Movement | Rapid Support Forces,23,75,0
+19,Darfur Joint Forces/JSAMF: Joint Force of Armed Struggle Movement | Civilians (Sudan),23,21,23
+20,Darfur Communal Militia (Sudan) | Darfur Communal Militia (Sudan),22,41,0

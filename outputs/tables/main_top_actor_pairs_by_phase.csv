@@ -1,0 +1,41 @@
+conflict_phase,actor_pair,political_violence_event_count,reported_fatalities,civilian_targeted_event_count,rank_within_phase
+pre_war_baseline,Darfur Communal Militia (Sudan) | Civilians (Sudan),350,280,350,1
+pre_war_baseline,Protesters (Sudan) | Police Forces of Sudan (2019-),182,71,182,2
+pre_war_baseline,Unidentified Armed Group (Sudan) | Civilians (Sudan),98,112,98,3
+pre_war_baseline,Police Forces of Sudan (2019-) | Civilians (Sudan),27,6,27,4
+pre_war_baseline,Twic Clan Militia (South Sudan) | Civilians (Sudan),24,62,24,5
+pre_war_baseline,Misseriya Ethnic Militia (Sudan) | Civilians (Sudan),22,90,22,6
+pre_war_baseline,Military Forces of Sudan (2019-2023) Rapid Support Forces | Civilians (Sudan),21,13,21,7
+pre_war_baseline,Twic Clan Militia (South Sudan) | Ngok Clan Militia (Sudan),18,80,0,8
+pre_war_baseline,Ingessana Ethnic Militia (Sudan) | Hausa Ethnic Militia (Sudan),17,271,0,9
+pre_war_baseline,Military Forces of Sudan (2019-) | Civilians (Sudan),17,6,17,10
+war_onset,Military Forces of Sudan (2019-) | Rapid Support Forces,628,2015,0,1
+war_onset,Rapid Support Forces | Civilians (Sudan),202,763,202,2
+war_onset,Rapid Support Forces | Military Forces of Sudan (2019-),91,622,0,3
+war_onset,Military Forces of Sudan (2019-) | Civilians (Sudan),49,174,49,4
+war_onset,Unidentified Armed Group (Sudan) | Civilians (Sudan),36,79,36,5
+war_onset,Darfur Communal Militia (Sudan) | Civilians (Sudan),30,36,30,6
+war_onset,Military Forces of Sudan (2019-2023) Rapid Support Forces | Military Forces of Sudan (2019-),24,89,0,7
+war_onset,Darfur Arab Militia (Sudan) | Civilians (Sudan),14,52,14,8
+war_onset,Rapid Support Forces | Masalit Ethnic Militia (Sudan),11,800,0,9
+war_onset,Military Forces of Sudan (2019-) | Military Forces of Sudan (2019-2023) Rapid Support Forces,9,8,0,10
+war_year_1,Military Forces of Sudan (2019-) | Rapid Support Forces,2794,5952,0,1
+war_year_1,Rapid Support Forces | Civilians (Sudan),974,2337,974,2
+war_year_1,Rapid Support Forces | Military Forces of Sudan (2019-),352,2459,0,3
+war_year_1,Military Forces of Sudan (2019-) | Civilians (Sudan),188,875,188,4
+war_year_1,Unidentified Armed Group (Sudan) | Civilians (Sudan),149,227,149,5
+war_year_1,Military Forces of Sudan (2019-) | No second actor recorded,64,0,0,6
+war_year_1,Darfur Communal Militia (Sudan) | Civilians (Sudan),48,89,48,7
+war_year_1,Rapid Support Forces | No second actor recorded,45,0,0,8
+war_year_1,Unidentified Armed Group (Sudan) | No second actor recorded,37,0,0,9
+war_year_1,SPLM-N-Abdelaziz: Sudan People's Liberation Movement (North) (Abdelaziz al-Hilu faction) | Military Forces of Sudan (2019-),32,120,0,10
+war_year_2,Military Forces of Sudan (2019-) | Rapid Support Forces,2076,6385,0,1
+war_year_2,Rapid Support Forces | Civilians (Sudan),1932,5105,1932,2
+war_year_2,Rapid Support Forces | Military Forces of Sudan (2019-),569,6935,0,3
+war_year_2,Military Forces of Sudan (2019-) | Civilians (Sudan),279,2424,279,4
+war_year_2,Rapid Support Forces | No second actor recorded,176,0,0,5
+war_year_2,Military Forces of Sudan (2019-) | No second actor recorded,168,0,0,6
+war_year_2,Darfur Communal Militia (Sudan) | Civilians (Sudan),151,125,151,7
+war_year_2,Unidentified Armed Group (Sudan) | Civilians (Sudan),110,227,110,8
+war_year_2,Rapid Support Forces | Rapid Support Forces,48,241,0,9
+war_year_2,Military Forces of Sudan (2019-) | SPLM-N-Abdelaziz: Sudan People's Liberation Movement (North) (Abdelaziz al-Hilu faction),34,74,0,10

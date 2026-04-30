@@ -1,0 +1,9 @@
+pandas
+numpy
+plotly
+jupyter
+nbformat
+matplotlib
+jinja2
+markdown
+kaleido

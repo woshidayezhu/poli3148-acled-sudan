@@ -1,0 +1,13 @@
+period,event_type,event_count
+post_war,Battles,5135
+post_war,Explosions/Remote violence,3855
+post_war,Strategic developments,3443
+post_war,Violence against civilians,3392
+post_war,Protests,251
+post_war,Riots,21
+pre_war,Protests,2207
+pre_war,Violence against civilians,665
+pre_war,Battles,285
+pre_war,Strategic developments,282
+pre_war,Riots,92
+pre_war,Explosions/Remote violence,20

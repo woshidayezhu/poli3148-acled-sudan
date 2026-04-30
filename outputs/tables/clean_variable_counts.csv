@@ -1,0 +1,28 @@
+variable,value,count
+period,post_war,16097
+period,pre_war,3551
+conflict_phase,war_year_2,7938
+conflict_phase,war_year_1,6530
+conflict_phase,pre_war_baseline,3551
+conflict_phase,war_onset,1629
+region_group,Khartoum,7735
+region_group,Darfur,4534
+region_group,Central Nile Corridor,3576
+region_group,Other Sudan,1961
+region_group,Kordofan,1842
+disorder_type,Political violence,13381
+disorder_type,Strategic developments,3725
+disorder_type,Demonstrations,2343
+disorder_type,Political violence; Demonstrations,199
+event_type,Battles,5420
+event_type,Violence against civilians,4057
+event_type,Explosions/Remote violence,3875
+event_type,Strategic developments,3725
+event_type,Protests,2458
+event_type,Riots,113
+is_political_violence,True,13580
+is_political_violence,False,6068
+civilian_targeted,False,14279
+civilian_targeted,True,5369
+has_fatalities,False,13914
+has_fatalities,True,5734

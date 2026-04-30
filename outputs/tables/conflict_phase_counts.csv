@@ -1,0 +1,5 @@
+conflict_phase,event_count_all,political_violence_event_count,reported_fatalities_all,reported_fatalities_political_violence,civilian_targeted_event_count_all,civilian_targeted_event_count_political_violence
+pre_war_baseline,3551,1176,2480,2470,875,875
+war_onset,1629,1227,5482,5482,368,368
+war_year_1,6530,5170,14486,14486,1489,1489
+war_year_2,7938,6007,23692,23680,2637,2637

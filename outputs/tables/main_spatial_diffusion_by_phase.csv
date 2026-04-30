@@ -1,0 +1,5 @@
+conflict_phase,mean_active_admin1_count,max_active_admin1_count,mean_admin1_diffusion_score,mean_region_group_diffusion_score,political_violence_event_count,reported_fatalities
+pre_war_baseline,12.6875,18,0.8396196094270375,0.6464732662001044,1176,2470
+war_onset,12.0,12,0.5512051804987923,0.5032322834058092,1227,5482
+war_year_1,15.6,18,0.5696635341986275,0.541940532221072,5170,14486
+war_year_2,16.916666666666668,18,0.7880599975296881,0.714263860764378,6007,23680

@@ -1,0 +1,46 @@
+Exploratory Analysis Overview
+=============================
+
+Cleaned data shape: 19,648 rows x 51 columns
+Date range: 2022-01-02 to 2025-04-30
+All events count: 19,648
+Political violence count: 13,580
+Post-war political violence count: 12,404
+Total reported fatalities: 46,140
+Total political violence reported fatalities: 46,118
+Civilian-targeted political violence event count: 5,369
+
+Saved tables:
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\monthly_event_counts_all.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\monthly_event_counts_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\monthly_event_counts_by_disorder_type.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\monthly_reported_fatalities_all.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\monthly_reported_fatalities_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\event_type_by_period.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\disorder_type_by_period.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\event_type_by_conflict_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\region_group_by_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\region_group_by_period.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\admin1_summary.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\civilian_targeting_by_region_group.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\civilian_targeting_by_conflict_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\civilian_targeting_by_region_and_phase.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\top_actor1_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\top_actor2_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\top_actor_pairs_political_violence.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\top_locations_political_violence.csv
+
+Saved figures:
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_01_monthly_events.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_02_monthly_reported_fatalities.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_03_event_type_distribution.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_04_region_group_counts.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_05_civilian_targeting_by_region.html
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\figures\fig_06_postwar_event_map.html
+
+Warnings and caveats:
+- Map uses all 12,404 post-war political violence events with valid coordinates.
+- ACLED fatalities are reported fatality estimates and should be described as reported fatalities.
+- This notebook is exploratory and does not make final analytical claims.
+- The notebook does not estimate causal effects of the 2023-04-15 breakpoint.
+- All tables and figures in this phase are generated from data/processed/acled_sudan_clean.csv.

@@ -1,0 +1,25 @@
+conflict_phase,event_type,event_count
+pre_war_baseline,Protests,2207
+pre_war_baseline,Violence against civilians,665
+pre_war_baseline,Battles,285
+pre_war_baseline,Strategic developments,282
+pre_war_baseline,Riots,92
+pre_war_baseline,Explosions/Remote violence,20
+war_onset,Battles,801
+war_onset,Strategic developments,347
+war_onset,Violence against civilians,293
+war_onset,Explosions/Remote violence,123
+war_onset,Protests,57
+war_onset,Riots,8
+war_year_1,Battles,2403
+war_year_1,Explosions/Remote violence,1651
+war_year_1,Strategic developments,1251
+war_year_1,Violence against civilians,1112
+war_year_1,Protests,109
+war_year_1,Riots,4
+war_year_2,Explosions/Remote violence,2081
+war_year_2,Violence against civilians,1987
+war_year_2,Battles,1931
+war_year_2,Strategic developments,1845
+war_year_2,Protests,85
+war_year_2,Riots,9

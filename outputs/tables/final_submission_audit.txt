@@ -1,0 +1,51 @@
+Final Submission Audit
+======================
+
+PASS: 42
+WARN: 1
+FAIL: 0
+
+Checks:
+- [PASS] required_file_exists:README.md: Found.
+- [PASS] required_file_exists:note_on_ai_use.md: Found.
+- [PASS] required_file_exists:requirements.txt: Found.
+- [PASS] required_file_exists:AGENTS.md: Found.
+- [PASS] required_file_exists:PROJECT_PLAN.md: Found.
+- [PASS] required_file_exists:data/raw/acled_sudan_2022_2025.csv: Found.
+- [PASS] required_file_exists:data/processed/acled_sudan_clean.csv: Found.
+- [PASS] required_file_exists:code/00_raw_data_audit.py: Found.
+- [PASS] required_file_exists:code/01_data_cleaning.ipynb: Found.
+- [PASS] required_file_exists:code/02_exploratory_analysis.ipynb: Found.
+- [PASS] required_file_exists:code/03_main_analysis.ipynb: Found.
+- [PASS] required_file_exists:code/Z_generate_report.py: Found.
+- [PASS] required_file_exists:docs/index.html: Found.
+- [PASS] required_file_exists:outputs/tables/report_generation_diagnostics.txt: Found.
+- [PASS] required_file_exists:outputs/tables/main_findings_for_report.csv: Found.
+- [PASS] required_file_exists:outputs/tables/main_analysis_summary.txt: Found.
+- [PASS] html_exists_nonempty: Size: 4,652,132 bytes.
+- [PASS] html_no_cdn_plotly: Contains 'cdn.plot.ly': False.
+- [PASS] html_no_qa_defense: Contains 'Q&A defense': False.
+- [PASS] html_no_confirmed_deaths: Contains 'confirmed deaths': False.
+- [PASS] html_contains_reported_fatalities: Contains 'reported fatalities': True.
+- [PASS] html_no_absolute_windows_paths: Absolute local Windows path pattern found: False.
+- [PASS] readme_project_title: Contains 'From Capital Battle to Multi-Regional War': True.
+- [PASS] readme_research_question: Contains 'How did the April 2023 outbreak of war transform the geography and civilian impact of political violence in Sudan?': True.
+- [PASS] readme_acled: Contains 'ACLED': True.
+- [PASS] readme_reported_fatalities: Contains 'reported fatalities': True.
+- [PASS] readme_how_to_reproduce: Contains 'How to Reproduce': True.
+- [PASS] readme_uid: Contains 'UID: 3036674912': True.
+- [PASS] note_on_ai_use_exists_only: File exists; content quality intentionally not evaluated in this phase.
+- [PASS] requirements_contains:pandas: pandas listed: True.
+- [PASS] requirements_contains:numpy: numpy listed: True.
+- [PASS] requirements_contains:plotly: plotly listed: True.
+- [PASS] requirements_contains:jupyter: jupyter listed: True.
+- [PASS] requirements_contains:nbformat: nbformat listed: True.
+- [PASS] requirements_contains:matplotlib: matplotlib listed: True.
+- [PASS] requirements_contains:jinja2: jinja2 listed: True.
+- [PASS] requirements_contains:markdown: markdown listed: True.
+- [PASS] requirements_contains:kaleido: kaleido listed: True.
+- [PASS] gitignore_tmp_ignored: .tmp ignored: True.
+- [PASS] gitignore_not_ignored:data/raw/acled_sudan_2022_2025.csv: Simple .gitignore rule check says ignored=False.
+- [PASS] gitignore_not_ignored:docs/index.html: Simple .gitignore rule check says ignored=False.
+- [PASS] gitignore_not_ignored:outputs/tables/: Simple .gitignore rule check says ignored=False.
+- [WARN] tmp_directory_not_required: .tmp exists locally but is ignored; remove it before zipped submission if required.

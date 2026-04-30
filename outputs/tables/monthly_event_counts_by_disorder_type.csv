@@ -1,0 +1,141 @@
+month_start,event_month,disorder_type,event_count
+2022-01-01,2022-01,Demonstrations,203
+2022-01-01,2022-01,Political violence,48
+2022-01-01,2022-01,Political violence; Demonstrations,26
+2022-01-01,2022-01,Strategic developments,12
+2022-02-01,2022-02,Demonstrations,131
+2022-02-01,2022-02,Political violence,47
+2022-02-01,2022-02,Political violence; Demonstrations,19
+2022-02-01,2022-02,Strategic developments,11
+2022-03-01,2022-03,Demonstrations,173
+2022-03-01,2022-03,Political violence,60
+2022-03-01,2022-03,Political violence; Demonstrations,28
+2022-03-01,2022-03,Strategic developments,10
+2022-04-01,2022-04,Demonstrations,153
+2022-04-01,2022-04,Political violence,47
+2022-04-01,2022-04,Political violence; Demonstrations,3
+2022-04-01,2022-04,Strategic developments,4
+2022-05-01,2022-05,Demonstrations,134
+2022-05-01,2022-05,Political violence,72
+2022-05-01,2022-05,Political violence; Demonstrations,23
+2022-05-01,2022-05,Strategic developments,22
+2022-06-01,2022-06,Demonstrations,164
+2022-06-01,2022-06,Political violence,77
+2022-06-01,2022-06,Political violence; Demonstrations,28
+2022-06-01,2022-06,Strategic developments,22
+2022-07-01,2022-07,Demonstrations,94
+2022-07-01,2022-07,Political violence,70
+2022-07-01,2022-07,Political violence; Demonstrations,10
+2022-07-01,2022-07,Strategic developments,9
+2022-08-01,2022-08,Demonstrations,75
+2022-08-01,2022-08,Political violence,45
+2022-08-01,2022-08,Political violence; Demonstrations,8
+2022-08-01,2022-08,Strategic developments,5
+2022-09-01,2022-09,Demonstrations,89
+2022-09-01,2022-09,Political violence,55
+2022-09-01,2022-09,Political violence; Demonstrations,2
+2022-09-01,2022-09,Strategic developments,11
+2022-10-01,2022-10,Demonstrations,178
+2022-10-01,2022-10,Political violence,67
+2022-10-01,2022-10,Political violence; Demonstrations,11
+2022-10-01,2022-10,Strategic developments,10
+2022-11-01,2022-11,Demonstrations,110
+2022-11-01,2022-11,Political violence,73
+2022-11-01,2022-11,Political violence; Demonstrations,9
+2022-11-01,2022-11,Strategic developments,27
+2022-12-01,2022-12,Demonstrations,148
+2022-12-01,2022-12,Political violence,74
+2022-12-01,2022-12,Political violence; Demonstrations,7
+2022-12-01,2022-12,Strategic developments,24
+2023-01-01,2023-01,Demonstrations,126
+2023-01-01,2023-01,Political violence,72
+2023-01-01,2023-01,Political violence; Demonstrations,9
+2023-01-01,2023-01,Strategic developments,39
+2023-02-01,2023-02,Demonstrations,112
+2023-02-01,2023-02,Political violence,74
+2023-02-01,2023-02,Political violence; Demonstrations,7
+2023-02-01,2023-02,Strategic developments,31
+2023-03-01,2023-03,Demonstrations,116
+2023-03-01,2023-03,Political violence,50
+2023-03-01,2023-03,Political violence; Demonstrations,2
+2023-03-01,2023-03,Strategic developments,21
+2023-04-01,2023-04,Demonstrations,102
+2023-04-01,2023-04,Political violence,394
+2023-04-01,2023-04,Political violence; Demonstrations,2
+2023-04-01,2023-04,Strategic developments,120
+2023-05-01,2023-05,Demonstrations,23
+2023-05-01,2023-05,Political violence,444
+2023-05-01,2023-05,Strategic developments,149
+2023-06-01,2023-06,Demonstrations,17
+2023-06-01,2023-06,Political violence,439
+2023-06-01,2023-06,Political violence; Demonstrations,1
+2023-06-01,2023-06,Strategic developments,102
+2023-07-01,2023-07,Demonstrations,19
+2023-07-01,2023-07,Political violence,539
+2023-07-01,2023-07,Political violence; Demonstrations,2
+2023-07-01,2023-07,Strategic developments,110
+2023-08-01,2023-08,Demonstrations,9
+2023-08-01,2023-08,Political violence,677
+2023-08-01,2023-08,Strategic developments,166
+2023-09-01,2023-09,Demonstrations,10
+2023-09-01,2023-09,Political violence,568
+2023-09-01,2023-09,Strategic developments,99
+2023-10-01,2023-10,Demonstrations,9
+2023-10-01,2023-10,Political violence,554
+2023-10-01,2023-10,Strategic developments,109
+2023-11-01,2023-11,Demonstrations,14
+2023-11-01,2023-11,Political violence,475
+2023-11-01,2023-11,Strategic developments,115
+2023-12-01,2023-12,Demonstrations,23
+2023-12-01,2023-12,Political violence,577
+2023-12-01,2023-12,Strategic developments,181
+2024-01-01,2024-01,Demonstrations,11
+2024-01-01,2024-01,Political violence,632
+2024-01-01,2024-01,Strategic developments,148
+2024-02-01,2024-02,Demonstrations,5
+2024-02-01,2024-02,Political violence,504
+2024-02-01,2024-02,Strategic developments,128
+2024-03-01,2024-03,Demonstrations,7
+2024-03-01,2024-03,Political violence,398
+2024-03-01,2024-03,Strategic developments,127
+2024-04-01,2024-04,Demonstrations,6
+2024-04-01,2024-04,Political violence,473
+2024-04-01,2024-04,Strategic developments,122
+2024-05-01,2024-05,Demonstrations,7
+2024-05-01,2024-05,Political violence,409
+2024-05-01,2024-05,Political violence; Demonstrations,1
+2024-05-01,2024-05,Strategic developments,84
+2024-06-01,2024-06,Demonstrations,4
+2024-06-01,2024-06,Political violence,392
+2024-06-01,2024-06,Strategic developments,107
+2024-07-01,2024-07,Demonstrations,1
+2024-07-01,2024-07,Political violence,355
+2024-07-01,2024-07,Strategic developments,132
+2024-08-01,2024-08,Demonstrations,12
+2024-08-01,2024-08,Political violence,491
+2024-08-01,2024-08,Strategic developments,117
+2024-09-01,2024-09,Demonstrations,6
+2024-09-01,2024-09,Political violence,580
+2024-09-01,2024-09,Strategic developments,124
+2024-10-01,2024-10,Demonstrations,4
+2024-10-01,2024-10,Political violence,710
+2024-10-01,2024-10,Strategic developments,183
+2024-11-01,2024-11,Demonstrations,2
+2024-11-01,2024-11,Political violence,501
+2024-11-01,2024-11,Strategic developments,196
+2024-12-01,2024-12,Demonstrations,9
+2024-12-01,2024-12,Political violence,518
+2024-12-01,2024-12,Political violence; Demonstrations,1
+2024-12-01,2024-12,Strategic developments,177
+2025-01-01,2025-01,Demonstrations,8
+2025-01-01,2025-01,Political violence,541
+2025-01-01,2025-01,Strategic developments,233
+2025-02-01,2025-02,Demonstrations,17
+2025-02-01,2025-02,Political violence,530
+2025-02-01,2025-02,Strategic developments,172
+2025-03-01,2025-03,Demonstrations,1
+2025-03-01,2025-03,Political violence,437
+2025-03-01,2025-03,Strategic developments,170
+2025-04-01,2025-04,Demonstrations,11
+2025-04-01,2025-04,Political violence,312
+2025-04-01,2025-04,Strategic developments,96

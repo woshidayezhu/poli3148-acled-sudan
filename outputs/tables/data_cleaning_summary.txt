@@ -1,0 +1,31 @@
+Data Cleaning Summary
+=====================
+
+Raw shape: 19,648 rows x 31 columns
+Cleaned shape: 19,648 rows x 51 columns
+Date range: 2022-01-02 to 2025-04-30
+Country values:
+country  count
+  Sudan  19648
+
+Unparseable date rows: 0
+Rows outside defined phases: 0
+All rows have region_group: True
+Political violence event count: 13,580
+Civilian targeted event count: 5,369
+Total reported fatalities: 46,140
+
+Saved output paths:
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\region_group_mapping.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\clean_missingness.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\clean_variable_counts.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\region_group_counts.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\conflict_phase_counts.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\political_violence_summary.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\top_fatality_events_qc.csv
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\outputs\tables\data_cleaning_summary.txt
+- C:\Users\wxzisniubi\Desktop\HKU\POLI3148\WU_XIZHENG_assignment_1\poli3148-acled-sudan\data\processed\acled_sudan_clean.csv
+
+Warnings:
+- admin3 is 100% missing in this export and should not be used for analysis.
+- civilian_targeting is missing for 72.67% of rows; this is expected for ACLED and is not treated as an error.
